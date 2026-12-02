@@ -1262,6 +1262,10 @@ footer{background:#050A17;border-top:1px solid rgba(212,175,55,.5)}
 .portal{flex-direction:column;gap:26px}
 .portal-third{position:relative;z-index:1;display:flex;justify-content:center;width:100%}
 .portal-third .portal-frame{width:min(280px,62vw)}
+
+/* ads row: three side by side (two on phones, third centered below) */
+.ugc-pair.ads-pair{max-width:980px;grid-template-columns:repeat(3,1fr)}
+@media(max-width:700px){.ugc-pair.ads-pair{grid-template-columns:1fr 1fr}.ugc-pair.ads-pair .card:nth-child(3){grid-column:1/-1;width:100%;max-width:62%;margin:0 auto}}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1736,6 +1740,38 @@ data-en="A sample product advertisement from our work."
 data-ar="نموذج لإعلان منتج من أعمالنا.">
 
 A sample product advertisement from our work.
+
+</p>
+
+</div>
+
+
+<div class="card work-card video-card">
+
+<video
+class="work-video"
+controls
+playsinline
+preload="metadata">
+<source
+src="VID-20261202-WA0077.mp4"
+type="video/mp4"
+onerror="this.closest('.video-card').style.display='none'">
+</video>
+
+<h3
+data-en="ADS · RESTAURANTS"
+data-ar="إعلانات · مطاعم">
+
+ADS · RESTAURANTS
+
+</h3>
+
+<p
+data-en="A sample restaurant advertisement from our work."
+data-ar="نموذج لإعلان مطعم من أعمالنا.">
+
+A sample restaurant advertisement from our work.
 
 </p>
 
