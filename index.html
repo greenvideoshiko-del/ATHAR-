@@ -1260,8 +1260,10 @@ footer{background:#050A17;border-top:1px solid rgba(212,175,55,.5)}
 
 /* ===== third hero video under the pair ===== */
 .portal{flex-direction:column;gap:26px}
-.portal-third{position:relative;z-index:1;display:flex;justify-content:center;width:100%}
-.portal-third .portal-frame{width:min(280px,62vw)}
+.portal-third{position:relative;z-index:1;display:flex;justify-content:center;align-items:flex-start;gap:18px;width:100%}
+.portal-third .portal-frame{width:min(250px,44vw);flex:0 0 auto}
+.portal-third .film-frame{margin-top:46px}
+@media(max-width:600px){.portal-third{gap:10px}.portal-third .film-frame{margin-top:30px}.portal-third .sound-btn{width:36px;height:36px;font-size:15px;bottom:10px;inset-inline-end:10px}}
 
 /* ads row: three side by side (two on phones, third centered below) */
 .ugc-pair.ads-pair{max-width:980px;grid-template-columns:repeat(3,1fr)}
@@ -1288,10 +1290,6 @@ footer{background:#050A17;border-top:1px solid rgba(212,175,55,.5)}
 /* ===== new first hero video, above the pair ===== */
 .portal-first{position:relative;z-index:1;display:flex;justify-content:center;width:100%}
 .portal-first .portal-frame{width:min(280px,62vw)}
-
-/* ===== brand film (About section) ===== */
-.about-film{display:flex;flex-direction:column;align-items:center;margin:46px auto 0}
-.about-film .portal-frame{width:min(300px,72vw)}
 
 /* car sample pair: equal card heights */
 .car-pair{align-items:stretch}
@@ -1482,6 +1480,10 @@ alt="ATHAR">
 <div class="portal-third">
 <div class="portal-frame portal-frame-3" id="portalFrame3">
 <video class="portal-video" muted loop playsinline autoplay preload="metadata" aria-label="ATHAR ad 3"><source src="hero-ad-4.mp4" type="video/mp4"></video>
+<button type="button" class="sound-btn" aria-label="Sound on/off" title="Sound"><span>&#128263;</span></button>
+</div>
+<div class="portal-frame film-frame" id="portalFrameFilm">
+<video class="portal-video" muted loop playsinline autoplay preload="metadata" aria-label="ATHAR brand film"><source src="athar-motion.mp4" type="video/mp4"></video>
 <button type="button" class="sound-btn" aria-label="Sound on/off" title="Sound"><span>&#128263;</span></button>
 </div>
 </div>
@@ -2874,14 +2876,6 @@ Every brand has a story. <span>We help it leave a mark.</span>
 
 </div>
 
-<div class="about-film">
-<h3 class="about-values-title" data-en="BRAND FILM" data-ar="فيلم العلامة">BRAND FILM</h3>
-<div class="portal-frame film-frame" id="portalFrameFilm">
-<video class="portal-video" muted loop playsinline autoplay preload="metadata" aria-label="ATHAR brand film"><source src="athar-motion.mp4" type="video/mp4"></video>
-<button type="button" class="sound-btn" aria-label="Sound on/off" title="Sound"><span>&#128263;</span></button>
-</div>
-</div>
-
 <div class="impact-mark" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
 
 <h3 class="about-values-title" data-en="OUR VALUES" data-ar="قيمنا">OUR VALUES</h3>
@@ -3823,7 +3817,7 @@ var f=document.getElementById('portalFrameFilm');
 if(!f){return;}
 var v=f.querySelector('video'),b=f.querySelector('.sound-btn'),ic=b.querySelector('span');
 var s=v.querySelectorAll('source');
-s[s.length-1].addEventListener('error',function(){f.parentNode.style.display='none';});
+s[s.length-1].addEventListener('error',function(){f.style.display='none';});
 function icon(el,muted){if(el){el.innerHTML=muted?'&#128263;':'&#128266;';}}
 function iconOf(video){var fr=video.closest('.portal-frame');return fr?fr.querySelector('.sound-btn span'):document.getElementById('soundIcon');}
 b.addEventListener('click',function(e){e.stopPropagation();v.muted=!v.muted;if(!v.muted&&v.paused){v.play();}icon(ic,v.muted);});
