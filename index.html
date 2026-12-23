@@ -1414,6 +1414,19 @@ footer p{color:var(--muted)}
 .ad-trio .ad-grid.two{grid-template-columns:repeat(2,1fr);max-width:700px;margin:0 auto}
 @media(max-width:600px){.ad-trio .ad-grid.two{grid-template-columns:1fr}}
 .work-series .ugc-pair.ads-pair{max-width:1000px}
+.ugc-pair.ads-pair.five{max-width:1060px;grid-template-columns:repeat(6,1fr)}
+.ugc-pair.ads-pair.five .card{grid-column:span 2}
+.ugc-pair.ads-pair.five .card:nth-child(4){grid-column:2/span 2}
+.ugc-pair.ads-pair.five .card:nth-child(5){grid-column:4/span 2}
+.ugc-pair.ads-pair.five .ad-frame{max-width:260px}
+.work-row .card{margin-top:0;margin-bottom:0}
+@media(max-width:700px){
+.ugc-pair.ads-pair.five{grid-template-columns:1fr 1fr}
+.ugc-pair.ads-pair.five .card{grid-column:auto}
+.ugc-pair.ads-pair.five .card:nth-child(3){grid-column:auto;max-width:none;width:auto;margin:0}
+.ugc-pair.ads-pair.five .card:nth-child(4){grid-column:auto}
+.ugc-pair.ads-pair.five .card:nth-child(5){grid-column:1/-1;max-width:62%;width:100%;margin:0 auto}
+}
 </style>
 </head>
 
@@ -1578,9 +1591,225 @@ AI ad samples, digital projects and business website demos.
 </div>
 <div class="work-series">
 
-<h3 class="series-title" data-en="LATEST ADS · QATIFI · HALO · TIME STOPS" data-ar="أحدث الإعلانات · القطيفي · HALO · الوقت يقف">LATEST ADS · QATIFI · HALO · TIME STOPS</h3>
+<h3 class="series-title" data-en="LATEST REELS · PERFUME · REAL ESTATE · COST · BARN'S · SHOWREEL" data-ar="أحدث الريلز · عطر · عقار · تكلفة · بارنز · شوريل">LATEST REELS · PERFUME · REAL ESTATE · COST · BARN'S · SHOWREEL</h3>
 
-<div class="ugc-pair ads-pair">
+<div class="ugc-pair ads-pair five work-row">
+<div class="card work-card video-card">
+
+<video
+class="work-video"
+controls
+playsinline
+preload="metadata"
+aria-label="Perfume ad reel by ATHAR" poster="perfume-reel-poster.jpg">
+<source
+src="perfume-reel.mp4"
+type="video/mp4"
+onerror="this.closest('.video-card').style.display='none'">
+</video>
+
+<h3
+data-en="PERFUME · CINEMATIC AD"
+data-ar="عطر · إعلان سينمائي">
+
+PERFUME · CINEMATIC AD
+
+</h3>
+
+<p
+data-en="19-second vertical reel: one phone photo becomes a cinematic perfume ad, no shoot and no studio. A sample made by ATHAR."
+data-ar="ريل عمودي ١٩ ثانية: صورة واحدة من الموبايل تتحول لإعلان عطر سينمائي، بدون تصوير وبدون استوديو. نموذج من أثر.">
+
+19-second vertical reel: one phone photo becomes a cinematic perfume ad, no shoot and no studio. A sample made by ATHAR.
+
+</p>
+
+</div>
+<div class="card work-card video-card">
+
+<video
+class="work-video"
+controls
+playsinline
+preload="metadata"
+aria-label="Real estate ad reel by ATHAR" poster="realestate-reel-poster.jpg">
+<source
+src="realestate-reel.mp4"
+type="video/mp4"
+onerror="this.closest('.video-card').style.display='none'">
+</video>
+
+<h3
+data-en="REAL ESTATE · RIYADH & DUBAI"
+data-ar="عقار · الرياض ودبي">
+
+REAL ESTATE · RIYADH & DUBAI
+
+</h3>
+
+<p
+data-en="22-second vertical reel: project photos become a full cinematic ad, ready in 24 hours. A sample made by ATHAR."
+data-ar="ريل عمودي ٢٢ ثانية: صور المشروع تتحول لإعلان سينمائي كامل، جاهز في ٢٤ ساعة. نموذج من أثر.">
+
+22-second vertical reel: project photos become a full cinematic ad, ready in 24 hours. A sample made by ATHAR.
+
+</p>
+
+</div>
+<div class="card work-card video-card">
+
+<video
+class="work-video"
+controls
+playsinline
+preload="metadata"
+aria-label="Cost comparison reel by ATHAR" poster="cost-reel-poster.jpg">
+<source
+src="cost-reel.mp4"
+type="video/mp4"
+onerror="this.closest('.video-card').style.display='none'">
+</video>
+
+<h3
+data-en="COST COMPARISON · SHOOT VS AI"
+data-ar="مقارنة التكلفة · تصوير تقليدي ضد الذكاء الاصطناعي">
+
+COST COMPARISON · SHOOT VS AI
+
+</h3>
+
+<p
+data-en="22-second vertical reel: a traditional shoot from 25–60k SAR over 2–4 weeks, against an AI ad ready in 24 hours. The on-screen figures are a rough market estimate. Made by ATHAR."
+data-ar="ريل عمودي ٢٢ ثانية: تصوير تقليدي من ٢٥ لـ٦٠ ألف ريال ومن ٢ لـ٤ أسابيع، مقابل إعلان بالذكاء الاصطناعي جاهز في ٢٤ ساعة. الأرقام على الشاشة تقدير تقريبي للسوق. من أثر.">
+
+22-second vertical reel: a traditional shoot from 25–60k SAR over 2–4 weeks, against an AI ad ready in 24 hours. The on-screen figures are a rough market estimate. Made by ATHAR.
+
+</p>
+
+</div>
+<div class="card work-card video-card">
+
+<video
+class="work-video"
+controls
+playsinline
+preload="metadata"
+aria-label="Barn's coffee spec ad reel by ATHAR" poster="barns-specad-reel-poster.jpg">
+<source
+src="barns-specad-reel.mp4"
+type="video/mp4"
+onerror="this.closest('.video-card').style.display='none'">
+</video>
+
+<h3
+data-en="SPEC AD · BARN'S COFFEE (UNOFFICIAL)"
+data-ar="إعلان تخيّلي · بارنز (غير رسمي)">
+
+SPEC AD · BARN'S COFFEE (UNOFFICIAL)
+
+</h3>
+
+<p
+data-en="20-second vertical spec ad for Barn's coffee: an unofficial concept by ATHAR, not a Barn's campaign, and no Barn's logo or official material is used."
+data-ar="إعلان عمودي ٢٠ ثانية تخيّلي لبارنز: تصوّر غير رسمي من أثر، مش حملة من بارنز، وبدون استخدام شعارها أو أي مواد رسمية.">
+
+20-second vertical spec ad for Barn's coffee: an unofficial concept by ATHAR, not a Barn's campaign, and no Barn's logo or official material is used.
+
+</p>
+
+</div>
+<div class="card work-card video-card">
+
+<video
+class="work-video"
+controls
+playsinline
+preload="metadata"
+aria-label="ATHAR showreel" poster="showreel-poster.jpg">
+<source
+src="showreel.mp4"
+type="video/mp4"
+onerror="this.closest('.video-card').style.display='none'">
+</video>
+
+<h3
+data-en="SHOWREEL · SIX SHOTS"
+data-ar="شوريل · ست لقطات">
+
+SHOWREEL · SIX SHOTS
+
+</h3>
+
+<p
+data-en="21-second showreel: six shots from our work — perfume, watches, real estate, coffee, restaurants and products. Made by ATHAR."
+data-ar="شوريل ٢١ ثانية: ست لقطات من شغلنا — عطور وساعات وعقار وقهوة ومطاعم ومنتجات. من أثر.">
+
+21-second showreel: six shots from our work — perfume, watches, real estate, coffee, restaurants and products. Made by ATHAR.
+
+</p>
+
+</div>
+</div>
+
+<div class="ad-cta">
+<p data-en="Want an ad like these for your brand?" data-ar="عايز إعلان زي دي لعلامتك؟">Want an ad like these for your brand?</p>
+<a class="btn btn-gold" href="https://wa.me/201289122717?text=Hello%20ATHAR%2C%20I%20saw%20your%20AI%20ad%20samples%20and%20I%27d%20like%20one%20for%20my%20business." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-en="ORDER YOUR AD ON WHATSAPP" data-ar="اطلب إعلانك على واتساب">ORDER YOUR AD ON WHATSAPP</span></a>
+</div>
+
+
+</div>
+<div class="work-series">
+
+<h3 class="series-title" data-en="FEATURED ADS · LAMBORGHINI · BLACK WATCH · QATIFI · HALO · MERCEDES" data-ar="إعلانات مميزة · لامبورجيني · الساعة السودا · القطيفي · هالو · مرسيدس">FEATURED ADS · LAMBORGHINI · BLACK WATCH · QATIFI · HALO · MERCEDES</h3>
+
+<div class="ugc-pair ads-pair five work-row">
+<div class="card work-card ad-card">
+
+<div class="ad-frame" style="background-image:url('https://i.ytimg.com/vi/SiDlImcuYZE/oar2.jpg')">
+<iframe
+src="https://www.youtube-nocookie.com/embed/SiDlImcuYZE?rel=0"
+title="Lamborghini supercar AI ad sample by ATHAR"
+loading="lazy"
+allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen></iframe>
+</div>
+
+<h3 data-en="LAMBORGHINI · THE SUPERCAR (UNOFFICIAL SAMPLE)" data-ar="لامبورجيني · السوبر رياضية (نموذج غير رسمي)">LAMBORGHINI · THE SUPERCAR (UNOFFICIAL SAMPLE)</h3>
+
+<p data-en="19-second vertical concept: a black Huracán, from the headlight close-up to the night road. Unofficial sample by ATHAR, not a Lamborghini campaign." data-ar="إعلان عمودي ١٩ ثانية: لامبورجيني هواركان سوداء، من الفانوس القريب لطريق ليلي. نموذج غير رسمي من أثر، مش حملة من لامبورجيني.">19-second vertical concept: a black Huracán, from the headlight close-up to the night road. Unofficial sample by ATHAR, not a Lamborghini campaign.</p>
+
+</div>
+<div class="card work-card video-card">
+
+<video
+class="work-video"
+controls
+playsinline
+preload="metadata"
+aria-label="KAIROX watch ad sample by ATHAR">
+<source
+src="kairox-ad.mp4"
+type="video/mp4"
+onerror="this.closest('.video-card').style.display='none'">
+</video>
+
+<h3
+data-en="ADS · KAIROX (FICTIONAL WATCH BRAND)"
+data-ar="إعلانات · كايروكس (علامة ساعة خيالية)">
+
+ADS · KAIROX (FICTIONAL WATCH BRAND)
+
+</h3>
+
+<p
+data-en="23-second vertical concept: a black chronograph in a dark studio, a suit cuff pulling back to reveal it on the wrist, then the KAIROX end card followed by the ATHAR end card. KAIROX is a fictional watch brand: an unofficial sample concept made by ATHAR, not client work and not a real watch company."
+data-ar="إعلان عمودي ٢٣ ثانية: ساعة كرونوغراف سوداء في استوديو معتم، وكم البذلة يتشمر ويبان الساعة على المعصم، وينتهي بكارت KAIROX ثم كارت أثر. كايروكس علامة ساعة خيالية: نموذج غير رسمي من أثر، مش شغل لعميل ومش شركة ساعات حقيقية.">
+
+23-second vertical concept: a black chronograph in a dark studio, a suit cuff pulling back to reveal it on the wrist, then the KAIROX end card followed by the ATHAR end card. KAIROX is a fictional watch brand: an unofficial sample concept made by ATHAR, not client work and not a real watch company.
+
+</p>
+
+</div>
 <div class="card work-card video-card">
 
 <video
@@ -1643,6 +1872,31 @@ data-ar="إعلان عمودي ٢٣ ثانية: افتتاحية بكسر زجا
 </p>
 
 </div>
+<div class="card work-card ad-card">
+
+<div class="ad-frame" style="background-image:url('https://i.ytimg.com/vi/pfGD5Uftow0/oar2.jpg')">
+<iframe
+src="https://www.youtube-nocookie.com/embed/pfGD5Uftow0?rel=0"
+title="Mercedes luxury sedan AI ad sample by ATHAR"
+loading="lazy"
+allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen></iframe>
+</div>
+
+<h3 data-en="MERCEDES · THE LUXURY SEDAN (UNOFFICIAL SAMPLE)" data-ar="مرسيدس · السيدان الفاخرة (نموذج غير رسمي)">MERCEDES · THE LUXURY SEDAN (UNOFFICIAL SAMPLE)</h3>
+
+<p data-en="15-second vertical concept: a black S-Class through the city at night, ending on our studio card. Unofficial sample by ATHAR, not a Mercedes campaign." data-ar="إعلان عمودي ١٥ ثانية: مرسيدس S-Class سوداء في المدينة بالليل، وينتهي بكارت أثر. نموذج غير رسمي من أثر، مش حملة من مرسيدس.">15-second vertical concept: a black S-Class through the city at night, ending on our studio card. Unofficial sample by ATHAR, not a Mercedes campaign.</p>
+
+</div>
+</div>
+
+
+</div>
+<div class="work-series">
+
+<h3 class="series-title" data-en="MORE ADS · TIME STOPS · REAL ESTATE · LUXURY VILLA" data-ar="إعلانات كمان · الوقت يقف · عقار · فيلا فاخرة">MORE ADS · TIME STOPS · REAL ESTATE · LUXURY VILLA</h3>
+
+<div class="ugc-pair ads-pair work-row">
 <div class="card work-card video-card">
 
 <video
@@ -1674,19 +1928,6 @@ data-ar="إعلان عمودي ٢٤ ثانية: الوقت بيقف حوالين
 </p>
 
 </div>
-</div>
-
-<div class="ad-cta">
-<p data-en="Want an ad like these for your brand?" data-ar="عايز إعلان زي دي لعلامتك؟">Want an ad like these for your brand?</p>
-<a class="btn btn-gold" href="https://wa.me/201289122717?text=Hello%20ATHAR%2C%20I%20saw%20your%20AI%20ad%20samples%20and%20I%27d%20like%20one%20for%20my%20business." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-en="ORDER YOUR AD ON WHATSAPP" data-ar="اطلب إعلانك على واتساب">ORDER YOUR AD ON WHATSAPP</span></a>
-</div>
-
-</div>
-<div class="work-series">
-
-<h3 class="series-title" data-en="REAL ESTATE · GOLDEN KEY · LUXURY VILLA" data-ar="عقارات · المفتاح الذهبي · فيلا فاخرة">REAL ESTATE · GOLDEN KEY · LUXURY VILLA</h3>
-
-<div class="ad-trio"><div class="ad-grid two">
 <div class="card work-card ad-card">
 
 <div class="ad-frame" style="background-image:url('https://i.ytimg.com/vi/eJLm2xPytXQ/oar2.jpg')">
@@ -1719,7 +1960,8 @@ allowfullscreen></iframe>
 <p data-en="A luxury villa concept: the exterior, the garden and the interior in one flowing sequence. An AI sample by ATHAR." data-ar="مفهوم إعلاني لفيلا فاخرة: الواجهة والحديقة والداخل في تسلسل واحد. نموذج بالذكاء الاصطناعي من أثر.">A luxury villa concept: the exterior, the garden and the interior in one flowing sequence. An AI sample by ATHAR.</p>
 
 </div>
-</div></div>
+</div>
+
 
 </div>
 <div class="work-series">
@@ -1870,40 +2112,9 @@ data-ar="إعلان عمودي ٢٦ ثانية: لامبورجيني هوارك�
 </div>
 <div class="work-series">
 
-<h3 class="series-title" data-en="PRODUCT & UGC · KAIROX · COFFEE · PERFUME" data-ar="نماذج منتجات وUGC · كايروكس · قهوة · عطر">PRODUCT & UGC · KAIROX · COFFEE · PERFUME</h3>
+<h3 class="series-title" data-en="PRODUCT & UGC · COFFEE · PERFUME" data-ar="نماذج منتجات وUGC · قهوة · عطر">PRODUCT & UGC · COFFEE · PERFUME</h3>
 
 <div class="ugc-pair ads-pair">
-<div class="card work-card video-card">
-
-<video
-class="work-video"
-controls
-playsinline
-preload="metadata"
-aria-label="KAIROX watch ad sample by ATHAR">
-<source
-src="kairox-ad.mp4"
-type="video/mp4"
-onerror="this.closest('.video-card').style.display='none'">
-</video>
-
-<h3
-data-en="ADS · KAIROX (FICTIONAL WATCH BRAND)"
-data-ar="إعلانات · كايروكس (علامة ساعة خيالية)">
-
-ADS · KAIROX (FICTIONAL WATCH BRAND)
-
-</h3>
-
-<p
-data-en="23-second vertical concept: a black chronograph in a dark studio, a suit cuff pulling back to reveal it on the wrist, then the KAIROX end card followed by the ATHAR end card. KAIROX is a fictional watch brand: an unofficial sample concept made by ATHAR, not client work and not a real watch company."
-data-ar="إعلان عمودي ٢٣ ثانية: ساعة كرونوغراف سوداء في استوديو معتم، وكم البذلة يتشمر ويبان الساعة على المعصم، وينتهي بكارت KAIROX ثم كارت أثر. كايروكس علامة ساعة خيالية: نموذج غير رسمي من أثر، مش شغل لعميل ومش شركة ساعات حقيقية.">
-
-23-second vertical concept: a black chronograph in a dark studio, a suit cuff pulling back to reveal it on the wrist, then the KAIROX end card followed by the ATHAR end card. KAIROX is a fictional watch brand: an unofficial sample concept made by ATHAR, not client work and not a real watch company.
-
-</p>
-
-</div>
 <div class="card work-card video-card">
 
 <video
@@ -4030,3 +4241,4 @@ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting
 .social-grid .social .si-behance{background:#000 url('behance-app-icon.png') center/cover no-repeat!important;border-radius:50%}
  </style>
  </style>
+
