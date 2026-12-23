@@ -4199,6 +4199,9 @@ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting
 .social-grid .social .si-behance{background:#000 url('behance-app-icon.png') center/cover no-repeat!important;border-radius:50%}
  </style>
  </style>
+
+
+
 <style id="athar-v2">
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap');
 
@@ -4325,6 +4328,19 @@ body.rtl{font-family:'Inter',Tahoma,Arial,sans-serif}
   .hero-buttons .btn,.hero-buttons .btn-outline{padding:13px 24px;font-size:.72rem}
 }
 
+
+/* ---------- v2.1: mark strip + small-screen text safety ---------- */
+.mark-strip{padding-left:24px!important;padding-right:24px!important}
+.mark-strip p{max-width:100%!important;overflow-wrap:break-word;line-height:1.5!important}
+.mark-strip span{max-width:100%!important;overflow-wrap:anywhere;white-space:normal!important;line-height:1.6!important}
+@media (max-width:600px){
+  .mark-strip{padding:26px 24px 88px!important}
+  .mark-strip p{font-size:clamp(15px,4.6vw,19px)!important}
+  .mark-strip span{font-size:clamp(9px,2.9vw,12px)!important;letter-spacing:1.1px!important}
+  h1,h2,h3,.section-title,.section-heading p{max-width:100%;overflow-wrap:break-word}
+  .cta-band{padding-bottom:88px!important}
+  footer{padding-bottom:96px!important}
+}
 </style>
 <script id="athar-v2-js">
 (function(){
@@ -4346,4 +4362,3 @@ body.rtl{font-family:'Inter',Tahoma,Arial,sans-serif}
   }catch(e){}
 })();
 </script>
-
