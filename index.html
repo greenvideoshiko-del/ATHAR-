@@ -4199,5 +4199,151 @@ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting
 .social-grid .social .si-behance{background:#000 url('behance-app-icon.png') center/cover no-repeat!important;border-radius:50%}
  </style>
  </style>
+<style id="athar-v2">
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap');
 
+:root{
+  --v2-ease:cubic-bezier(.22,.61,.36,1);
+  --v2-r-lg:22px;
+  --v2-r-md:16px;
+  --v2-eyebrow:.7rem;
+  --v2-h1:clamp(2.4rem,6vw,4.8rem);
+  --v2-h2:clamp(1.75rem,3.2vw,2.75rem);
+  --v2-lead:clamp(1rem,1.25vw,1.12rem);
+  --v2-body:.95rem;
+  --v2-card-title:.88rem;
+  --v2-card-text:.8rem;
+  --v2-line:rgba(212,175,55,.16);
+  --v2-line-hi:rgba(212,175,55,.45);
+}
+
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.004em}
+body.rtl{font-family:'Inter',Tahoma,Arial,sans-serif}
+
+/* ---------- rhythm ---------- */
+.section{padding:clamp(58px,7.5vw,104px) 0}
+.section-heading{margin-bottom:clamp(26px,3.6vw,44px)}
+.section-title{font-size:var(--v2-h2);font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.section-description{font-size:var(--v2-body);font-weight:300;line-height:1.75;color:var(--muted);max-width:58ch;margin:14px auto 0}
+.eyebrow-no,.section-heading .eyebrow-no{font-size:var(--v2-eyebrow);font-weight:600;letter-spacing:.28em;text-transform:uppercase;opacity:.85}
+
+/* ---------- hero ---------- */
+.hero h1{font-size:var(--v2-h1);font-weight:800;letter-spacing:-.035em;line-height:1.04;max-width:20ch;margin-left:auto;margin-right:auto}
+.hero-sub{font-size:var(--v2-lead);font-weight:600;letter-spacing:.005em;line-height:1.6;max-width:44ch;margin:20px auto 0}
+.hero-description{font-size:var(--v2-body);font-weight:300;line-height:1.8;max-width:54ch;margin:18px auto 0;opacity:.9}
+.hero-buttons{gap:14px;margin-top:34px}
+.hero-buttons .btn,.hero-buttons .btn-outline,.btn-gold{border-radius:999px;padding:15px 32px;font-size:.78rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;transition:transform .45s var(--v2-ease),box-shadow .45s var(--v2-ease),background .45s var(--v2-ease)}
+.hero-buttons .btn:hover,.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(212,175,55,.28)}
+
+/* ---------- series heads ---------- */
+.work-series{margin-bottom:clamp(44px,5.5vw,76px)}
+.series-title{font-size:clamp(.95rem,1.5vw,1.15rem);font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px}
+.series-sub{font-size:.72rem;font-weight:400;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:clamp(18px,2.4vw,28px)}
+
+/* ---------- cards ---------- */
+.ugc-pair{gap:clamp(14px,2.2vw,28px)}
+.card.work-card,.work-card{
+  background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
+  border:1px solid var(--v2-line);
+  border-radius:var(--v2-r-lg);
+  padding:14px 14px 22px;
+  transition:transform .55s var(--v2-ease),border-color .55s var(--v2-ease),box-shadow .55s var(--v2-ease);
+}
+.card.work-card:hover,.work-card:hover{transform:translateY(-6px);border-color:var(--v2-line-hi);box-shadow:0 26px 64px rgba(0,0,0,.45)}
+.work-card .work-video,.work-card .ad-frame{
+  border-radius:var(--v2-r-md);
+  border:1px solid rgba(255,255,255,.09);
+  box-shadow:none;
+  max-width:min(300px,100%);
+}
+.work-card h3{
+  font-size:var(--v2-card-title);
+  font-weight:600;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  line-height:1.4;
+  margin:20px 0 8px;
+  color:#fff;
+}
+.work-card p{
+  font-size:var(--v2-card-text);
+  font-weight:300;
+  line-height:1.65;
+  color:var(--muted);
+  max-width:32ch;
+  margin:0 auto;
+}
+.video-card .work-video{transition:transform .8s var(--v2-ease),filter .8s var(--v2-ease)}
+.video-card:hover .work-video{transform:scale(1.015)}
+
+/* ---------- pricing ---------- */
+.price-card{border-radius:var(--v2-r-lg);padding:clamp(20px,2.6vw,30px);transition:transform .5s var(--v2-ease),box-shadow .5s var(--v2-ease),border-color .5s var(--v2-ease)}
+.price-card:hover{transform:translateY(-4px);border-color:var(--v2-line-hi);box-shadow:0 20px 48px rgba(11,42,87,.12)}
+.price{font-size:clamp(1.9rem,3.2vw,2.6rem);font-weight:800;letter-spacing:-.03em;line-height:1}
+.price-desc,.price-from{font-weight:300;line-height:1.6}
+.price-btn{border-radius:999px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.75rem}
+
+/* ---------- other cards ---------- */
+.card:not(.work-card){border-radius:var(--v2-r-lg);transition:transform .5s var(--v2-ease),box-shadow .5s var(--v2-ease)}
+.card:not(.work-card):hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(0,0,0,.28)}
+.card h3{letter-spacing:-.01em}
+
+/* ---------- motion ---------- */
+.v2-reveal{opacity:0;transform:translateY(24px);transition:opacity .85s var(--v2-ease),transform .85s var(--v2-ease)}
+.v2-reveal.v2-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .v2-reveal{opacity:1!important;transform:none!important;transition:none!important}
+  .card.work-card:hover,.work-card:hover,.price-card:hover,.card:not(.work-card):hover{transform:none}
+}
+
+/* ---------- mobile tuning ---------- */
+@media (max-width:600px){
+  .hero h1{letter-spacing:-.03em;line-height:1.08}
+  .hero-sub{font-size:1rem;max-width:30ch}
+  .work-card{padding:10px 10px 18px;border-radius:18px}
+  .work-card h3{font-size:.78rem;letter-spacing:.07em;margin:14px 0 6px}
+  .work-card p{font-size:.74rem;line-height:1.55}
+  .series-title{letter-spacing:.14em}
+}
+
+/* ---------- hero sizing (v2.1) ---------- */
+.hero-logo{height:clamp(84px,9vw,128px)!important;width:auto!important;margin-bottom:6px!important}
+.hero.hero-top{padding:70px 20px 0!important}
+.hero.hero-main{padding:6px 20px 54px!important}
+.hero h1{font-size:clamp(1.9rem,4.05vw,3.3rem)!important;max-width:24ch!important;margin-top:12px}
+.hero .eyebrow-no,.hero-main .eyebrow-no{font-size:.62rem!important;letter-spacing:.24em!important;margin-top:8px!important}
+.hero-sub{font-size:clamp(.95rem,1.1vw,1.05rem)!important;margin-top:14px!important;max-width:40ch!important}
+.hero-description{font-size:.9rem!important;margin-top:12px!important;line-height:1.7!important;max-width:50ch!important}
+.hero-buttons{margin-top:24px!important}
+@media (max-width:600px){
+  .hero-logo{height:92px!important}
+  .hero.hero-top{padding:56px 16px 0!important}
+  .hero.hero-main{padding:4px 16px 40px!important}
+  .hero h1{font-size:clamp(1.55rem,6.6vw,2rem)!important;line-height:1.14!important}
+  .hero-sub{font-size:.92rem!important}
+  .hero-description{font-size:.84rem!important}
+  .hero-buttons .btn,.hero-buttons .btn-outline{padding:13px 24px;font-size:.72rem}
+}
+
+</style>
+<script id="athar-v2-js">
+(function(){
+  try{
+    document.querySelectorAll('img:not([loading])').forEach(function(i){i.loading='lazy';i.decoding='async';});
+    document.querySelectorAll('video').forEach(function(v){
+      if(!v.hasAttribute('preload')) v.preload='none';
+      if(!v.hasAttribute('poster') && v.getAttribute('data-poster')) v.poster=v.getAttribute('data-poster');
+    });
+    if(!('IntersectionObserver' in window)) return;
+    var targets=[].slice.call(document.querySelectorAll('.section-heading,.work-series,.card,.price-card,.cta-band'));
+    targets.forEach(function(e){e.classList.add('v2-reveal');});
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('v2-in');io.unobserve(en.target);}
+      });
+    },{threshold:.06,rootMargin:'0px 0px -30px 0px'});
+    targets.forEach(function(e){io.observe(e);});
+  }catch(e){}
+})();
+</script>
 
