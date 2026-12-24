@@ -1028,6 +1028,7 @@ a.demo-card:hover .demo-tag.live{background:var(--gold);color:var(--navy)}
 .price-card h3{font-size:17px;line-height:1.35;margin:0 0 4px;padding-inline-end:34px;color:var(--navy)}
 .price-from{font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--gold-dark);min-height:18px}
 .price{font-size:42px;font-weight:800;line-height:1.1;color:var(--navy);margin:2px 0 10px}
+.price.price-quote{font-size:1.5rem;line-height:1.25}
 .price-desc{font-size:14px;line-height:1.6;color:var(--muted);margin:0 0 14px}
 .price-list{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:9px;font-size:14px;color:var(--navy)}
 .price-list li{position:relative;padding-inline-start:24px;line-height:1.5}
