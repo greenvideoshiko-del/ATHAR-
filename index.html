@@ -4341,6 +4341,13 @@ body.rtl{font-family:'Inter',Tahoma,Arial,sans-serif}
   .cta-band{padding-bottom:88px!important}
   footer{padding-bottom:96px!important}
 }
+
+/* v2.2: keep the mark-strip text clear of the fixed WhatsApp / back-to-top buttons on phones */
+@media (max-width:600px){
+  .mark-strip p,.mark-strip span{max-width:236px!important;margin-left:auto!important;margin-right:auto!important}
+  .mark-strip p{font-size:15px!important;line-height:1.35!important}
+  .mark-strip span{font-size:9.5px!important;letter-spacing:.8px!important;line-height:1.5!important}
+}
 </style>
 <script id="athar-v2-js">
 (function(){
