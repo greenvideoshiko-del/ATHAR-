@@ -957,10 +957,11 @@ nav.scrolled{box-shadow:0 8px 32px rgba(11,42,87,.14)}
 .footer-links a{color:#fff;text-decoration:none;font-weight:700;opacity:.85;transition:.25s}
 .footer-links a:hover{color:var(--gold-light);opacity:1}
 .menu-btn{display:none;width:44px;height:44px;border:1px solid var(--border);border-radius:12px;background:#fff;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
-.menu-btn span{width:20px;height:2px;background:var(--navy);border-radius:2px;transition:.3s}
-.menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.menu-btn.open span:nth-child(2){opacity:0}
-.menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.menu-btn svg{width:22px;height:22px;display:block;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
+.menu-btn svg path{transition:opacity .25s}
+.menu-btn .mx{opacity:0}
+.menu-btn.open path:not(.mx){opacity:0}
+.menu-btn.open .mx{opacity:1}
 .mobile-menu{position:fixed;top:70px;left:0;right:0;background:rgba(255,255,255,.98);backdrop-filter:blur(14px);border-bottom:3px solid var(--gold);padding:8px 22px 18px;display:none;flex-direction:column;z-index:999;box-shadow:0 20px 40px rgba(11,42,87,.15)}
 .mobile-menu.open{display:flex}
 .mobile-menu a{padding:15px 4px;color:var(--navy);font-weight:700;border-bottom:1px solid var(--border);text-decoration:none}
@@ -1040,7 +1041,8 @@ a.demo-card:hover .demo-tag.live{background:var(--gold);color:var(--navy)}
 .ribbon{background:var(--navy-deep);border-block:2px solid var(--gold);overflow:hidden;direction:ltr;padding:13px 0}
 .ribbon-track{display:flex;width:max-content;gap:26px;animation:marquee 38s linear infinite}
 .ribbon-track span{color:#fff;font-weight:800;font-size:15px;letter-spacing:.06em;white-space:nowrap}
-.ribbon-track b{color:var(--gold);font-weight:400}
+.ribbon-track b{color:var(--gold);font-weight:400;display:inline-flex;align-items:center}
+.ribbon-track .rb-star{width:13px;height:13px;display:block;fill:var(--gold)}
 @keyframes marquee{to{transform:translateX(-50%)}}
 .ribbon:hover .ribbon-track{animation-play-state:paused}
 /* click ripple: every tap leaves a mark */
@@ -1134,8 +1136,7 @@ nav.scrolled{box-shadow:0 10px 34px rgba(0,0,0,.55)}
 .nav-links a.nav-cta:hover{background:var(--gold-light);color:var(--navy)}
 .language-btn{background:rgba(255,255,255,.06);color:#F7F2E6;border:1px solid rgba(212,175,55,.35)}
 .language-btn:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
-.menu-btn{background:rgba(255,255,255,.06);border-color:rgba(212,175,55,.30)}
-.menu-btn span{background:var(--gold-light)}
+.menu-btn{background:rgba(255,255,255,.06);border-color:rgba(212,175,55,.30);color:var(--gold-light)}
 .mobile-menu{background:rgba(9,18,31,.98);border-bottom:2px solid var(--gold)}
 .mobile-menu a{color:#E6ECF5;border-bottom-color:rgba(255,255,255,.08)}
 .progress{background:linear-gradient(90deg,var(--gold),var(--gold-light))}
@@ -1464,9 +1465,9 @@ alt="ATHAR أثر">
 type="button"
 class="language-btn"
 id="languageBtn">
-Arabic
+عربي
 </button>
-<button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><svg class="menu-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7.5h16"/><path d="M4 12h16"/><path d="M4 16.5h16"/><path class="mx" d="M6.8 6.8 17.2 17.2"/><path class="mx" d="M17.2 6.8 6.8 17.2"/></svg></button>
 
 </div>
 
@@ -1540,7 +1541,7 @@ ATHAR makes AI video ads for brands in the Gulf and worldwide: real estate, rest
 </div>
 </section>
 
-<div class="ribbon" aria-hidden="true"><div class="ribbon-track"><span>مواقع إلكترونية</span><b>✦</b><span>WEBSITES</span><b>✦</b><span>متاجر شوبيفاي</span><b>✦</b><span>SHOPIFY STORES</span><b>✦</b><span>QR CODE</span><b>✦</b><span>إعلانات AI</span><b>✦</b><span>AI ADS</span><b>✦</b><span>فيديو AI</span><b>✦</b><span>AI VIDEO</span><b>✦</b><span>واتساب</span><b>✦</b><span>WHATSAPP</span><b>✦</b><span>خرائط جوجل</span><b>✦</b><span>GOOGLE MAPS</span><b>✦</b><span>مواقع إلكترونية</span><b>✦</b><span>WEBSITES</span><b>✦</b><span>متاجر شوبيفاي</span><b>✦</b><span>SHOPIFY STORES</span><b>✦</b><span>QR CODE</span><b>✦</b><span>إعلانات AI</span><b>✦</b><span>AI ADS</span><b>✦</b><span>فيديو AI</span><b>✦</b><span>AI VIDEO</span><b>✦</b><span>واتساب</span><b>✦</b><span>WHATSAPP</span><b>✦</b><span>خرائط جوجل</span><b>✦</b><span>GOOGLE MAPS</span><b>✦</b></div></div>
+<div class="ribbon" aria-hidden="true"><div class="ribbon-track"><span>مواقع إلكترونية</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>WEBSITES</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>متاجر شوبيفاي</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>SHOPIFY STORES</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>QR CODE</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>إعلانات AI</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>AI ADS</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>فيديو AI</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>AI VIDEO</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>واتساب</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>WHATSAPP</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>خرائط جوجل</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>GOOGLE MAPS</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>مواقع إلكترونية</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>WEBSITES</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>متاجر شوبيفاي</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>SHOPIFY STORES</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>QR CODE</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>إعلانات AI</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>AI ADS</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>فيديو AI</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>AI VIDEO</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>واتساب</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>WHATSAPP</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>خرائط جوجل</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b><span>GOOGLE MAPS</span><b aria-hidden="true"><svg class="rb-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.6 14.2 9.8 22.4 12 14.2 14.2 12 22.4 9.8 14.2 1.6 12 9.8 9.8Z"/></svg></b></div></div>
 <div class="mark-strip"><p>مشروعك يستحق أن يترك أثرًا</p><span>YOUR BUSINESS DESERVES TO LEAVE A MARK</span></div>
 
 <section
@@ -1729,7 +1730,7 @@ data-ar="شوريل ٢١ ثانية: ست لقطات من شغلنا — عطو�
 
 <div class="ad-cta">
 <p data-en="Want an ad like these for your brand?" data-ar="عايز إعلان زي دي لعلامتك؟">Want an ad like these for your brand?</p>
-<a class="btn btn-gold" href="https://wa.me/201289122717?text=Hello%20ATHAR%2C%20I%20saw%20your%20AI%20ad%20samples%20and%20I%27d%20like%20one%20for%20my%20business." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-en="ORDER YOUR AD ON WHATSAPP" data-ar="اطلب إعلانك على واتساب">ORDER YOUR AD ON WHATSAPP</span></a>
+<a class="btn btn-gold" href="https://wa.me/201289122717?text=Hello%20ATHAR%2C%20I%20saw%20your%20AI%20ad%20samples%20and%20I%27d%20like%20one%20for%20my%20business." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-en="ORDER YOUR AD ON WHATSAPP" data-ar="اطلب إعلانك على واتساب">ORDER YOUR AD ON WHATSAPP</span></a>
 </div>
 
 
@@ -2607,7 +2608,7 @@ Your website is designed to work beautifully on phones, tablets and computers.
 
 <div class="card">
 <div class="icon">
-<i class="fa-brands fa-whatsapp"></i>
+<svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
 </div>
 
 <h3
@@ -3360,7 +3361,7 @@ Designed for mobile and desktop
 
 <div class="contact-item">
 
-<i class="fa-brands fa-whatsapp"></i>
+<svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
 
 <span
 data-en="Direct WhatsApp communication"
@@ -3676,7 +3677,7 @@ rel="noopener"
 class="whatsapp"
 aria-label="WhatsApp">
 
-<i class="fa-brands fa-whatsapp"></i>
+<svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
 
 </a>
 
@@ -3687,7 +3688,7 @@ class="top-btn"
 id="topBtn"
 aria-label="Back to top">
 
-<i class="fa-solid fa-arrow-up"></i>
+<svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19.2V5.2"/><path d="M6.2 11 12 5.2 17.8 11"/></svg>
 
 </button>
 
@@ -3748,7 +3749,7 @@ language === "ar" ? "rtl" : "ltr";
 
 
 languageBtn.textContent =
-language === "ar" ? "EN" : "Arabic";
+language === "ar" ? "EN" : "عربي";
 
 }
 
@@ -4358,6 +4359,10 @@ body.rtl{font-family:'Inter',Tahoma,Arial,sans-serif}
   .mark-strip p{font-size:15px!important;line-height:1.35!important}
   .mark-strip span{font-size:9.5px!important;letter-spacing:.8px!important;line-height:1.5!important}
 }
+
+/* UI icons: inline SVG, one weight (1.9 stroke) in the gold/navy identity */
+.ui-ic{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.wa-ic{width:1em;height:1em;display:block;fill:currentColor}
 </style>
 <script id="athar-v2-js">
 (function(){
