@@ -184,6 +184,11 @@ width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
 background:rgba(6,8,13,.72);border:1px solid var(--line-2);backdrop-filter:blur(8px);
 }
 .hero-video .sound-btn svg{width:18px;height:18px;stroke:var(--gold-2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hero-play{position:absolute;inset:0;z-index:2;display:grid;place-items:center;background:linear-gradient(180deg,rgba(6,8,13,.18),rgba(6,8,13,.5))}
+.hero-play span{width:66px;height:66px;border-radius:50%;border:1px solid rgba(232,194,90,.85);background:rgba(6,8,13,.62);display:grid;place-items:center;backdrop-filter:blur(6px);transition:transform .3s var(--ease),background .3s}
+.hero-play:hover span{transform:scale(1.06);background:rgba(201,151,28,.8)}
+.hero-play svg{width:22px;height:22px;fill:#fff;margin-inline-start:3px}
+.hero-video.playing .hero-play{display:none}
 
 /* ---------- gulf band + marquee ---------- */
 .gulf{
@@ -532,6 +537,7 @@ html{scroll-behavior:auto}
       <video id="heroVideo" muted loop playsinline autoplay preload="metadata" poster="showreel-poster.jpg" aria-label="ATHAR showreel">
         <source src="showreel.mp4" type="video/mp4">
       </video>
+      <button type="button" class="hero-play" id="heroPlay" aria-label="Play showreel"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></button>
       <button type="button" class="sound-btn" id="soundBtn" aria-label="Sound on or off">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
       </button>
@@ -1461,9 +1467,13 @@ if(menuBtn&&mobileMenu){
 /* ---------- hero video + sound ---------- */
 var heroVideo=document.getElementById("heroVideo"), soundBtn=document.getElementById("soundBtn");
 if(heroVideo){
+  var heroFrame=heroVideo.parentNode, heroPlay=document.getElementById("heroPlay");
   var small=window.matchMedia("(max-width:820px)").matches;
   if(small){heroVideo.removeAttribute("autoplay");heroVideo.preload="none";}
-  var p=heroVideo.play(); if(p&&p.catch){p.catch(function(){});}
+  else{var p=heroVideo.play(); if(p&&p.catch){p.catch(function(){});}}
+  heroVideo.addEventListener("play",function(){if(heroFrame)heroFrame.classList.add("playing");});
+  heroVideo.addEventListener("pause",function(){if(heroFrame)heroFrame.classList.remove("playing");});
+  if(heroPlay){heroPlay.addEventListener("click",function(){heroVideo.muted=false;var q=heroVideo.play();if(q&&q.catch){q.catch(function(){});}});}
   if(soundBtn){
     soundBtn.addEventListener("click",function(){
       heroVideo.muted=!heroVideo.muted;
