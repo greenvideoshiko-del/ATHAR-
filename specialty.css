@@ -1332,3 +1332,81 @@ footer p{color:var(--muted)}
 .spec-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
 .spec-links a{font-size:13px;color:var(--gold-ink);border:1px solid rgba(212,175,55,.35);border-radius:999px;padding:9px 16px;text-decoration:none;font-weight:700;transition:.25s}
 .spec-links a:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+
+/* ============================================================
+   ATHAR AI CREATIVE STUDIO — unified header & footer chrome
+   Appended 2026-12-29. Matches the homepage identity:
+   near-black + gold. Content areas keep their own styling.
+   ============================================================ */
+nav{
+  background:rgba(6,8,13,.94)!important;
+  border-bottom:1px solid rgba(201,151,28,.22)!important;
+  box-shadow:0 10px 30px rgba(0,0,0,.35)!important;
+  backdrop-filter:blur(18px) saturate(1.2)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(1.2)!important;
+}
+nav .logo img{
+  mix-blend-mode:normal!important;
+  filter:none!important;
+  height:40px!important;
+  width:auto!important;
+}
+.nav-links a{
+  color:rgba(245,242,234,.68)!important;
+  font-size:.72rem!important;
+  letter-spacing:.1em!important;
+  text-transform:uppercase!important;
+  font-weight:500!important;
+}
+[dir="rtl"] .nav-links a{letter-spacing:0!important}
+.nav-links a:hover{color:#E8C25A!important}
+.nav-links a::after{background:#C9971C!important}
+.nav-links a[style]{color:#E8C25A!important}
+nav .nav-cta{
+  background:linear-gradient(135deg,#E8C25A,#C9971C)!important;
+  color:#0A0C10!important;
+  border:0!important;
+  border-radius:100px!important;
+  font-weight:700!important;
+  font-size:.7rem!important;
+  letter-spacing:.1em!important;
+  padding:11px 18px!important;
+}
+nav .nav-cta:hover{box-shadow:0 12px 26px rgba(201,151,28,.32)!important}
+.language-btn{
+  background:transparent!important;
+  color:#F5F2EA!important;
+  border:1px solid rgba(201,151,28,.42)!important;
+  border-radius:100px!important;
+  font-weight:700!important;
+}
+.language-btn:hover{background:rgba(201,151,28,.14)!important;color:#E8C25A!important}
+.menu-btn svg,.menu-btn svg path{stroke:#E8C25A!important}
+.mobile-menu{
+  background:rgba(6,8,13,.98)!important;
+  border-bottom:1px solid rgba(201,151,28,.22)!important;
+  backdrop-filter:blur(20px)!important;
+}
+.mobile-menu a{
+  color:rgba(245,242,234,.75)!important;
+  border-bottom:1px solid rgba(255,255,255,.07)!important;
+}
+.mobile-menu a:hover{color:#E8C25A!important}
+.mobile-menu .btn,.mobile-menu .nav-cta{
+  background:linear-gradient(135deg,#E8C25A,#C9971C)!important;
+  color:#0A0C10!important;border:0!important;
+}
+footer{
+  background:#04060A!important;
+  border-top:1px solid rgba(201,151,28,.22)!important;
+  padding:48px 20px 34px!important;
+}
+footer h2 img{filter:none!important;height:44px!important}
+footer p{color:rgba(245,242,234,.52)!important}
+footer .footer-links a{
+  color:rgba(245,242,234,.68)!important;
+  font-size:.8rem!important;
+}
+footer .footer-links a:hover{color:#E8C25A!important}
+footer a{color:inherit}
+.whatsapp{background:#25D366!important;box-shadow:0 12px 30px rgba(37,211,102,.32)!important}
