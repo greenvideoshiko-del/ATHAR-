@@ -2983,32 +2983,14 @@ Your new digital page is ready to share with your customers.
 </section>
 
 
-<section
-class="section"
-id="package">
-
-<div class="section-heading">
-
-<h2
-class="section-title"
-data-en='THE <span>SMART PAGE</span>'
-data-ar='<span>الصفحة الذكية</span>'>
-
-THE <span>SMART PAGE</span>
-
-</h2>
-
-<p
-class="section-description"
-data-en="Everything your customer needs to discover and contact your business."
-data-ar="كل ما يحتاجه عميلك للتعرف على مشروعك والتواصل معك.">
-
-Everything your customer needs to discover and contact your business.
-
-</p>
-
-</div>
-
+<section class="section sec-mini-block" id="package">
+<div class="oud-wrap">
+<details class="mini-svc">
+<summary>
+<span class="mini-kicker" data-en="SECONDARY SERVICE" data-ar="خدمة ثانوية">SECONDARY SERVICE</span>
+<span class="mini-title" data-en="THE SMART PAGE — business websites, Shopify stores, QR codes and Google Maps. Everything your customer needs to discover and contact your business." data-ar="الصفحة الذكية — مواقع الأعمال، متاجر شوبيفاي، أكواد QR وخرائط جوجل. كل ما يحتاجه عميلك للتعرف على مشروعك والتواصل معك.">THE SMART PAGE — business websites, Shopify stores, QR codes and Google Maps. Everything your customer needs to discover and contact your business.</span>
+<span class="mini-more" data-en="DETAILS" data-ar="التفاصيل">DETAILS</span>
+</summary>
 <div class="package-wrap">
 
 <div class="package">
@@ -3109,7 +3091,8 @@ REQUEST YOUR PAGE
 </div>
 
 </div>
-
+</details>
+</div>
 </section>
 
 
@@ -4594,6 +4577,20 @@ display:grid;place-items:center;text-align:center;overflow:hidden;
 .oud-visual.oud-film{background:#050505;display:block;padding:0}
 .oud-video{display:block;width:100%;height:100%;object-fit:cover;border-radius:19px;background:#050505}
 @media(max-width:600px){.oud-visual{max-width:280px}}
+/* ---------- secondary service mini block ---------- */
+.sec-mini-block{padding:clamp(26px,3.4vw,44px) 0!important}
+.mini-svc{border:1px solid var(--v2-line,var(--border));border-radius:16px;background:rgba(255,255,255,.022);padding:14px 18px}
+.mini-svc summary{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;cursor:pointer;list-style:none}
+.mini-svc summary::-webkit-details-marker{display:none}
+.mini-svc summary::marker{content:""}
+.mini-kicker{font-size:.56rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.mini-title{flex:1 1 320px;font-size:.8rem;color:var(--body,#C9D3E0);line-height:1.5;font-weight:300}
+.mini-more{font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);border:1px solid var(--v2-line,var(--border));border-radius:100px;padding:6px 12px;white-space:nowrap}
+.mini-svc[open] .mini-more{background:rgba(212,175,55,.12)}
+.mini-svc .package-wrap{margin-top:18px;max-width:420px}
+.mini-svc .package{padding:20px 18px}
+.mini-svc .package h3{font-size:1rem}
+.mini-svc .package-list li{font-size:.78rem}
 </style>
 <script id="athar-v2-js">
 (function(){
