@@ -182,4 +182,9 @@ footer{border-top:1px solid rgba(255,255,255,.08);background:#050F1C;padding:cla
 .card-cover img[src$="realestate-reel-poster.jpg"],.a-cover img[src$="realestate-reel-poster.jpg"]{object-position:center 92%}
 .card-cover img[src$="cost-reel-poster.jpg"],.a-cover img[src$="cost-reel-poster.jpg"]{object-position:center 86%}
 
+/* ---------- in-article film ---------- */
+.a-film{max-width:430px;margin:30px auto 6px}
+.a-film video{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#050505}
+.a-cap{margin:12px 0 0;font-size:.72rem;color:var(--muted-2);text-align:center;font-weight:300}
+
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
