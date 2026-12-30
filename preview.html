@@ -4320,7 +4320,15 @@ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting
 }catch(err){}
 })();
 </script>
-</body>
+
+<script>
+(function(){
+function syncTop(){document.body.classList.toggle('scrolled',window.scrollY>420);}
+window.addEventListener('scroll',syncTop,{passive:true});
+syncTop();
+})();
+</script>
+</body></body>
  </html>
 <style>
  .si-email svg{display:none}
@@ -4485,6 +4493,10 @@ body.rtl{font-family:'Inter',Tahoma,Arial,sans-serif}
 /* UI icons: inline SVG, one weight (1.9 stroke) in the gold/navy identity */
 .ui-ic{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .wa-ic{width:1em;height:1em;display:block;fill:currentColor}
+
+/* ===== back-to-top only after scrolling (keeps hero CTA clear on mobile) ===== */
+.top-btn{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility .25s ease,background .3s,color .3s}
+body.scrolled .top-btn{opacity:1;visibility:visible;pointer-events:auto}
 </style>
 <script id="athar-v2-js">
 (function(){
