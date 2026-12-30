@@ -1,0 +1,24 @@
+/* ATHAR moving-circle background layer — restored from the pre-redesign homepage, in the current navy/gold identity */
+.athar-rings{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.athar-rings i{position:absolute;border-radius:50%;will-change:transform;
+  background:repeating-radial-gradient(circle,transparent 0 26px,rgba(201,151,28,.11) 27px 28px)}
+.athar-rings .ring-a{width:920px;height:920px;right:-320px;top:-260px;animation:athar-spin 90s linear infinite}
+.athar-rings .ring-b{width:620px;height:620px;left:-260px;bottom:-240px;
+  background:repeating-radial-gradient(circle,transparent 0 22px,rgba(232,194,90,.075) 23px 24px);
+  animation:athar-spin-rev 120s linear infinite}
+.athar-rings b{position:absolute;border-radius:50%;border:1.5px solid rgba(201,151,28,.45);opacity:0;
+  animation:athar-ripple 7s ease-out infinite}
+.athar-rings .r1{width:420px;height:420px;left:7%;top:46%;margin:-210px 0 0 -210px}
+.athar-rings .r2{width:420px;height:420px;left:7%;top:46%;margin:-210px 0 0 -210px;animation-delay:3.5s}
+@keyframes athar-spin{to{transform:rotate(360deg)}}
+@keyframes athar-spin-rev{to{transform:rotate(-360deg)}}
+@keyframes athar-ripple{0%{transform:scale(.45);opacity:.5}70%{opacity:.1}100%{transform:scale(1.9);opacity:0}}
+@media (max-width:760px){
+  .athar-rings .ring-a{width:620px;height:620px;right:-260px;top:-170px}
+  .athar-rings .ring-b{width:420px;height:420px;left:-190px;bottom:-170px}
+  .athar-rings .r1,.athar-rings .r2{width:280px;height:280px;margin:-140px 0 0 -140px;left:3%;top:34%}
+}
+@media (prefers-reduced-motion:reduce){
+  .athar-rings i{animation:none}
+  .athar-rings b{animation:none;opacity:.16}
+}
