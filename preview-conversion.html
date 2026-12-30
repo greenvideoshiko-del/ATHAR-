@@ -3092,12 +3092,13 @@ REQUEST YOUR PAGE
 
 </div>
 </details>
-</div>
-</section>
-
-
-<section class="section dark">
-
+<details class="mini-svc mini-qr">
+<summary>
+<span class="mini-kicker" data-en="SECONDARY SERVICE" data-ar="خدمة ثانوية">SECONDARY SERVICE</span>
+<span class="mini-title" data-en="QR CODE — share your business instantly with a custom QR code." data-ar="رمز QR — شارك مشروعك فورًا برمز QR مخصص.">QR CODE — share your business instantly with a custom QR code.</span>
+<span class="mini-more" data-en="DETAILS" data-ar="التفاصيل">DETAILS</span>
+</summary>
+<div class="mini-body">
 <div class="section-heading">
 
 <h2
@@ -3148,8 +3149,13 @@ Scan to visit ATHAR.
 
 
 </div>
-
+</div>
+</details>
+</div>
 </section>
+
+
+
 
 <section class="also-band" id="also">
 <div class="also-inner">
@@ -4591,6 +4597,16 @@ display:grid;place-items:center;text-align:center;overflow:hidden;
 .mini-svc .package{padding:20px 18px}
 .mini-svc .package h3{font-size:1rem}
 .mini-svc .package-list li{font-size:.78rem}
+.mini-svc + .mini-svc{margin-top:10px}
+.mini-svc .mini-body{padding-top:8px}
+.mini-svc .mini-body .section-heading{margin-bottom:6px}
+.mini-svc .mini-body .section-title{font-size:1.02rem;letter-spacing:-.01em;margin-bottom:6px}
+.mini-svc .mini-body .section-title::after{display:none}
+.mini-svc .mini-body .section-description{font-size:.78rem;margin-top:4px}
+.mini-svc .qr-container{max-width:330px;margin:14px auto 0;padding:18px}
+.mini-svc .qr-container img{width:170px;height:auto;margin:10px auto}
+.mini-svc .qr-url{font-size:.66rem}
+
 </style>
 <script id="athar-v2-js">
 (function(){
