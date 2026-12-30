@@ -1608,19 +1608,16 @@ Our main service is AI video ads for brands in Saudi Arabia, Kuwait, UAE and Qat
 </div>
 <div class="svc-grid">
 <article class="svc-card">
-<span class="svc-tag" data-en="MAIN SERVICE" data-ar="الخدمة الأساسية">MAIN SERVICE</span>
 <h3 data-en="Product &amp; perfume ads" data-ar="إعلانات المنتجات والعطور">Product &amp; perfume ads</h3>
 <p data-en="One product photo becomes a cinematic vertical ad for Reels, TikTok and Shorts. Perfume, watches, fashion, cosmetics and any luxury product." data-ar="صورة منتج واحدة تتحول لإعلان عمودي سينمائي للريلز وتيك توك وشورتس. عطور، ساعات، أزياء، مستحضرات تجميل، وأي منتج فاخر.">One product photo becomes a cinematic vertical ad for Reels, TikTok and Shorts. Perfume, watches, fashion, cosmetics and any luxury product.</p>
 <a class="btn btn-gold" href="https://wa.me/201289122717?text=Hello%20ATHAR%2C%20I%27d%20like%20an%20AI%20video%20ad%20for%20my%20product." target="_blank" rel="noopener" data-en="ORDER THIS AD" data-ar="اطلب الإعلان ده">ORDER THIS AD</a>
 </article>
 <article class="svc-card">
-<span class="svc-tag" data-en="AI VIDEO ADVERTISING" data-ar="إعلانات فيديو">AI VIDEO ADVERTISING</span>
 <h3 data-en="Real estate &amp; hospitality ads" data-ar="إعلانات العقارات والضيافة">Real estate &amp; hospitality ads</h3>
 <p data-en="Project photos and renders become a walkthrough ad for compounds, villas, hotels and restaurants, ready for the launch campaign." data-ar="صور ومشاهد المشروع تتحول لإعلان جولة للمجمعات والفلل والفنادق والمطاعم، جاهز لحملة الإطلاق.">Project photos and renders become a walkthrough ad for compounds, villas, hotels and restaurants, ready for the launch campaign.</p>
 <a class="btn btn-outline" href="https://wa.me/201289122717?text=Hello%20ATHAR%2C%20I%27d%20like%20an%20AI%20video%20ad%20for%20a%20real%20estate%20or%20hospitality%20project." target="_blank" rel="noopener" data-en="ORDER THIS AD" data-ar="اطلب الإعلان ده">ORDER THIS AD</a>
 </article>
 <article class="svc-card">
-<span class="svc-tag" data-en="AI VIDEO ADVERTISING" data-ar="إعلانات فيديو">AI VIDEO ADVERTISING</span>
 <h3 data-en="Clinics &amp; app ads" data-ar="إعلانات العيادات والتطبيقات">Clinics &amp; app ads</h3>
 <p data-en="Clear, calm clinic and app ads that explain the service and push the booking, in Arabic and English." data-ar="إعلانات عيادات وتطبيقات واضحة وهادية بتشرح الخدمة وبتدفع للحجز، بالعربي والإنجليزي.">Clear, calm clinic and app ads that explain the service and push the booking, in Arabic and English.</p>
 <a class="btn btn-outline" href="https://wa.me/201289122717?text=Hello%20ATHAR%2C%20I%27d%20like%20an%20AI%20video%20ad%20for%20my%20clinic%20or%20app." target="_blank" rel="noopener" data-en="ORDER THIS AD" data-ar="اطلب الإعلان ده">ORDER THIS AD</a>
@@ -4323,12 +4320,12 @@ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting
 
 <script>
 (function(){
-function syncTop(){document.body.classList.toggle('scrolled',window.scrollY>420);}
+function syncTop(){var y=window.scrollY;document.body.classList.toggle('scrolled',y>420);document.body.classList.toggle('scrolled-sm',y>160);}
 window.addEventListener('scroll',syncTop,{passive:true});
 syncTop();
 })();
 </script>
-</body></body>
+</body>
  </html>
 <style>
  .si-email svg{display:none}
@@ -4497,6 +4494,16 @@ body.rtl{font-family:'Inter',Tahoma,Arial,sans-serif}
 /* ===== back-to-top only after scrolling (keeps hero CTA clear on mobile) ===== */
 .top-btn{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility .25s ease,background .3s,color .3s}
 body.scrolled .top-btn{opacity:1;visibility:visible;pointer-events:auto}
+
+/* ===== mobile CTA clearance + few-result gallery ===== */
+@media (max-width:600px){
+  .whatsapp{transition:opacity .25s ease,visibility .25s ease}
+  body:not(.scrolled-sm) .whatsapp{opacity:0;visibility:hidden;pointer-events:none}
+  .hero{padding-bottom:110px}
+}
+.work-series.few .series-grid{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:16px}
+.work-series.few .series-grid>*{flex:0 0 auto;width:min(300px,100%)}
+.work-series.few .series-grid>.ugc-pair,.work-series.few .series-grid>.work-single{flex:0 0 100%;width:100%;max-width:640px}
 </style>
 <script id="athar-v2-js">
 (function(){
@@ -4539,6 +4546,7 @@ body.scrolled .top-btn{opacity:1;visibility:visible;pointer-events:auto}
     series.forEach(function(sec){
       var vis = sec.querySelectorAll('.work-card:not(.is-hidden)').length;
       sec.style.display = vis ? '' : 'none';
+      sec.classList.toggle('few', vis > 0 && vis <= 2);
     });
   });
 })();
